@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- Background Image -->
+    <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/221808/sky.jpg" class="background" alt="Sky Background">
+
+    <!-- Particle Effect -->
+    <div class="circle-container"></div>
+
+    <!-- Contact Form -->
+    <div class="form-container">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" id="fullName" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="subject" placeholder="Subject" required>
+        <textarea id="message" placeholder="Your Message..." required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+
+</body>
+
+</html>
